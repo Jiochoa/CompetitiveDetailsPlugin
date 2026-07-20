@@ -1,0 +1,11 @@
+## Interface: 120001
+## Title: Competitive Details
+## Notes: Details! plugin - compare your group's DPS against top logged Mythic+ runs.
+## Author: Juan Ochoa
+## Version: 0.1.0
+## Dependencies: Details
+## SavedVariables: CompetitiveDetailsDB
+## IconTexture: Interface\ICONS\Achievement_ChallengeMode_Gold
+
+Data.lua
+Core.lua

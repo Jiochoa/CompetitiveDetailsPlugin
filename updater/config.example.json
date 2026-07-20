@@ -1,0 +1,14 @@
+{
+  "client_id": "YOUR_WARCRAFT_LOGS_CLIENT_ID",
+  "client_secret": "YOUR_WARCRAFT_LOGS_CLIENT_SECRET",
+
+  "zone_id": null,
+
+  "brackets": [0],
+
+  "specs": "dps",
+
+  "dungeon_map_ids": {},
+
+  "output": "../CompetitiveDetails/Data.lua"
+}
